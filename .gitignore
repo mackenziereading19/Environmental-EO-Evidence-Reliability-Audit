@@ -1,0 +1,15 @@
+.DS_Store
+._*
+*.zip
+*.tif
+*.tiff
+*.gpkg
+*.geojson
+*.aux.xml
+*.backup_*
+*.bak
+*.tmp
+.venv/
+.venv*/
+__pycache__/
+*.pyc
