@@ -1,0 +1,34 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If you reference this work, please cite the frozen analytical release.",
+  "title": "Environmental EO Evidence Reliability Audit",
+  "authors": [
+    {
+      "family-names": "Reading",
+      "given-names": "Mackenzie"
+    }
+  ],
+  "version": "1.0.0",
+  "date-released": "2026-09-15",
+  "url": "https://github.com/mackenziereading19/Environmental-EO-Evidence-Reliability-Audit/releases/tag/v1.0.0",
+  "keywords": [
+    "earth observation",
+    "environmental evidence",
+    "spatial data quality",
+    "woodland screening",
+    "evidence reliability"
+  ],
+  "preferred-citation": {
+    "type": "report",
+    "title": "Environmental EO Evidence Reliability Audit",
+    "authors": [
+      {
+        "family-names": "Reading",
+        "given-names": "Mackenzie"
+      }
+    ],
+    "year": 2026,
+    "url": "https://github.com/mackenziereading19/Environmental-EO-Evidence-Reliability-Audit/releases/tag/v1.0.0"
+  },
+  "abstract": "Documented analytical record examining agreement, disagreement and semantic differences between satellite-derived vegetation indicators and mapped woodland evidence in Bridgend County Borough. Standalone analytical scripts were not preserved. Third-party data-use restrictions apply."
+}
